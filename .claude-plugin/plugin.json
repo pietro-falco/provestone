@@ -1,0 +1,8 @@
+{
+  "name": "provestone",
+  "version": "0.1.0",
+  "description": "Checks finished work against files, git and exit codes before the agent says it is done.",
+  "author": { "name": "Pietro Falco" },
+  "repository": "https://github.com/pietro-falco/provestone",
+  "license": "Apache-2.0"
+}

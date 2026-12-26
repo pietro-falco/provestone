@@ -1,0 +1,12 @@
+{
+  "name": "provestone",
+  "description": "The provestone skill for Claude Code.",
+  "owner": { "name": "Pietro Falco" },
+  "plugins": [
+    {
+      "name": "provestone",
+      "source": "./",
+      "description": "Checks finished work against files, git and exit codes before the agent says it is done."
+    }
+  ]
+}

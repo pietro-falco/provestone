@@ -1,0 +1,8 @@
+# provestone
+
+> Checks what a coding agent says it did, against files, git and exit codes, before the work and after it. No model in the check, no dependencies.
+
+- [Install it with an agent](https://raw.githubusercontent.com/pietro-falco/provestone/main/INSTALL.md): steps for Claude Code, Codex, Gemini CLI, Antigravity, Copilot and Cursor
+- [The skill](https://raw.githubusercontent.com/pietro-falco/provestone/main/skills/verify-done/SKILL.md): when to run it and how to write claims about the effect of the work
+- [The claims file](https://raw.githubusercontent.com/pietro-falco/provestone/main/docs/claims.md): types, fields, exit codes
+- [Ten real cases](https://raw.githubusercontent.com/pietro-falco/provestone/main/cases/README.md): "done" that was not done, rebuilt so you can run them

@@ -1,0 +1,24 @@
+{
+  "version": "0.1",
+  "claims": [
+    {
+      "id": "the tests ran and none failed",
+      "type": "command",
+      "run": "npm test",
+      "timeoutMs": 300000,
+      "expect": { "exitCode": 0, "stdout": { "kind": "substring", "value": "the cases do what their page says" } }
+    },
+    {
+      "id": "the cases still give the numbers in the README",
+      "type": "command",
+      "run": "npm run --silent cases",
+      "expect": { "exitCode": 0, "stdout": { "kind": "substring", "value": "0 of 10 caught, 5 of 10 already true before the work\nclaims about the effect:     10 of 10 caught" } }
+    },
+    {
+      "id": "the license in the last commit is Apache 2.0",
+      "type": "git_committed",
+      "path": "LICENSE",
+      "match": { "kind": "substring", "value": "Apache License" }
+    }
+  ]
+}

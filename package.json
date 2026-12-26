@@ -1,0 +1,20 @@
+{
+  "name": "provestone",
+  "version": "0.1.0",
+  "description": "Checks what your coding agent says it did, against files, git and exit codes.",
+  "keywords": ["coding-agents", "ai-agents", "agent-skills", "verification", "claude-code", "codex", "gemini-cli", "cli"],
+  "homepage": "https://github.com/pietro-falco/provestone#readme",
+  "bugs": "https://github.com/pietro-falco/provestone/issues",
+  "repository": { "type": "git", "url": "git+https://github.com/pietro-falco/provestone.git" },
+  "license": "Apache-2.0",
+  "author": "Pietro Falco",
+  "type": "module",
+  "exports": "./lib/verify.mjs",
+  "bin": { "provestone": "lib/cli.mjs" },
+  "files": ["lib", "skills", "docs", "AGENTS.md", "INSTALL.md", "CHANGELOG.md", "SECURITY.md", "NOTICE", "llms.txt"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/verify.test.mjs test/repo.test.mjs",
+    "cases": "node cases/run.mjs"
+  }
+}

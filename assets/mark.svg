@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="A dark stone with two streaks: one of gold, one that breaks up">
+  <path fill="#17212b" d="M31 5h31l25 21 5 33-22 32H33L6 69 4 33z"/>
+  <path fill="#26343f" d="M31 5h31L50 24 27 29 4 33z"/>
+  <g fill="none" stroke-width="10">
+    <path stroke="#e3a72f" stroke-linecap="round" d="M23 60 74 31"/>
+    <path stroke="#a9603a" stroke-dasharray="15 6 9 8 5 9 2.5 30" d="M29 78 80 49"/>
+  </g>
+  <path fill="none" stroke="#6f8496" stroke-width="1.5" stroke-linejoin="round" d="M31 5h31l25 21 5 33-22 32H33L6 69 4 33z"/>
+</svg>
